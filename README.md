@@ -8,15 +8,15 @@
 
   ### 👩‍💻 Python, Kotlin, Langchain, AI-SDK, Hadoop, Apache Spark
 
-  <!-- TODAY_CONTRIBUTIONS: 17 -->
-  <!-- MONTH_CONTRIBUTIONS: 49 2026-12 -->
-  ![Today's Contributions](https://img.shields.io/badge/Today's%20Contributions-17-purple)
-  ![This Month's Contributions](https://img.shields.io/badge/This%20Month's%20Contributions-49-orange)
+  <!-- TODAY_CONTRIBUTIONS: 6 -->
+  <!-- MONTH_CONTRIBUTIONS: 58 2026-12 -->
+  ![Today's Contributions](https://img.shields.io/badge/Today's%20Contributions-6-purple)
+  ![This Month's Contributions](https://img.shields.io/badge/This%20Month's%20Contributions-58-orange)
 
-  <!-- TODAY_COMMITS: 17 -->
-  <!-- MONTH_COMMITS: 37 2026-12 -->
-  ![Today's Commits](https://img.shields.io/badge/Today's%20Commits-17-blue)
-  ![This Month's Commits](https://img.shields.io/badge/This%20Month's%20Commits-37-green)
+  <!-- TODAY_COMMITS: 6 -->
+  <!-- MONTH_COMMITS: 44 2026-12 -->
+  ![Today's Commits](https://img.shields.io/badge/Today's%20Commits-6-blue)
+  ![This Month's Commits](https://img.shields.io/badge/This%20Month's%20Commits-44-green)
   
   *June 2025 update: currently i have job out of app development, so i may do codes less frequent than before..   
   but it's not stopping me to learn more! DM does stil open tho :D*
